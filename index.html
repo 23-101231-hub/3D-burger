@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger House</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- Import the component -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+</head>
+<body>
+
+    <nav>
+       <div class="logo">Burger <br>
+        House</div>
+         <ul class="nav-links">
+             <li><a href="#disciplines">Home</a></li>
+             <li><a href="#competitions">About us</a></li>
+             <li><a href="#news">Products</a></li>
+             <li><a href="#news">Content</a></li>
+             <li><a href="#news">Order</a></li>
+         </ul>
+         <div class="nav-bar">
+         <img src="imgs/Frame 13.png" alt="">
+         <img src="imgs/Frame 12.png" alt="">
+         <a class="button" href="">LOGIN   REGISTER</a>
+        </div>
+     </nav>
+
+     <section class="hero">
+        <div class="hero-text">SEE <br>  FEEL <br> CRAVE <br>
+            ORDER</div>
+          <img class="model burger-drop" src="imgs/Group 1.png" alt="">
+            <!-- <model-viewer class="model burger-drop" src="model/burger 3d model (1).glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+                <div class="progress-bar hide" slot="progress-bar">
+                    <div class="update-bar"></div>
+                </div>
+                <button slot="ar-button" id="ar-button">
+                    View in your space
+                </button>
+            </model-viewer> -->
+
+        <div class="hero-text">
+            <span>CLICK</span> <br>
+            TO SEE <br>
+            WHAT'S <br>
+            INSIDE</div>
+     </section>
+
+     <section class="section2">
+        <div class="section2-content">
+            <div class="section2-text">CUSTOMIZE YOUR <br> OWN BURGER</div>
+            
+            <div class="text-and-ingredients">
+                <div class="ingredient-list left-side">
+                    <div class="ingredient-item" data-label="Lettuce">
+                        <span class="label">Lettuce</span>
+                        <img src="imgs/Vector 3.png" alt="">
+           
+                    </div>
+                    <div class="ingredient-item" data-label="Cheddar">
+                        <span class="label">Cheddar</span>
+                        <img src="imgs/Vector 3.png" alt="">
+                   
+                    </div>
+                </div>
+
+                <!-- Placeholder for the burger image that will be moved by JS -->
+                <div class="burger-in-section2-placeholder"></div>
+
+                <div class="ingredient-list right-side">
+                    <div class="ingredient-item" data-label="Bun">
+                        <span class="label">Bun</span>
+                    <img src="imgs/Vector 1.png" alt="">
+                    </div>
+                    <div class="ingredient-item" data-label="Tomatoes">
+                        <span class="label">Tomatoes</span>
+                        <img src="imgs/Vector 1.png" alt="">
+                    </div>
+                    <div class="ingredient-item" data-label="Beef Burger">
+                        <span class="label">Beef Burger</span>
+                        <img src="imgs/Vector 1.png" alt="">
+                    </div>
+                  <a class="add-more-things button" href="#">Add more things</a>
+                </div>
+            </div>
+        </div>
+     </section>
+
+
+
+<section class="section3">
+    <div class="text-box">
+  <div class="section3-header">Our Story</div>
+  <div class="p1">We started with one simple idea — make burgers that make <br>
+     people happy. From our soft buns to juicy patties and fresh toppings, everything is made to satisfy your cravings. <br>
+      It's not just a meal, it's happiness between two buns!</div>
+      <div class="p1">Every burger we make is crafted with care, passion, and <br>
+        a love for good food. <br>
+        Because great taste never goes out of style.</div>
+</div>
+<img src="imgs/Group 35.png" alt="">
+</section>
+
+
+
+
+<section class="paper-section">
+    <div class="paper-bigbox">
+        <div class="paper-text">A very special offer DON'T MISS ! </div>
+        <div class="paper-smallbox">
+            <div class="paper-text">40% OFF </div>
+            <a class="button2" href="#">View Offer</a>
+        </div>
+    </div>
+
+</section>
+
+
+
+<section class="section5">
+    <div class="section5-box">
+        <div class="section5-smalltext">always fresh</div>
+        <div class="section5-title">From Texas with <br> American Love</div>
+        <div class="p2">Our signature burger made with 100% fresh beef,<br>
+             grilled to perfection, topped with melted cheese, <br> 
+             crisp lettuce, juicy tomatoes, and our special <br>
+              house sauce — all packed in a soft, toasted bun. <br>
+               Simple. Juicy. Perfect.</div>
+        <div class="button3">ORDER NOW</div>
+    </div>
+    <model-viewer class="model3" src="model/hamburger 3d model (2).glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+        <div class="progress-bar hide" slot="progress-bar">
+            <div class="update-bar"></div>
+        </div>
+        <button slot="ar-button" id="ar-button">
+            View in your space
+        </button>
+       
+    </model-viewer>
+   
+</section>
+
+
+
+<section class="section6">
+    <model-viewer class="model4" src="model/model2/french fries 3d model.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="0.76" exposure="0.63" shadow-softness="1">
+        <div class="progress-bar hide" slot="progress-bar">
+            <div class="update-bar"></div>
+        </div>
+        <button slot="ar-button" id="ar-button">
+            View in your space
+        </button>
+     
+    </model-viewer>
+
+    <div class="section5-box">
+        <div class="section5-smalltext">always fresh</div>
+        <div class="section5-title">And Served with our <br>
+             SWEET POTATOES</div>
+        <div class="p2">Crispy on the outside, soft and sweet on the <br>
+             inside — our Sweet Potato Fries are the perfect <br>
+              balance of flavor and crunch. Lightly seasoned <br>
+               and cooked to golden perfection, they're the <br>
+                ideal side for any burger or meal.</div>
+        <div class="button3 change">ORDER NOW</div>
+    </div>
+</section>
+
+
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-column">
+            <h2>Burger<br>House</h2>
+        </div>
+
+        <div class="footer-column">
+            <h3>About us</h3>
+            <ul>
+                <li><a href="#">Catering & Events</a></li>
+                <li><a href="#">Our Story</a></li>
+                <li><a href="#">Our Team</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Explore</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Reservation</a></li>
+                <li><a href="#">Featured dish</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Contact us</h3>
+            <ul>
+                <li><a href="#">Email</a></li>
+                <li><a href="#">Phone</a></li>
+                <li><a href="#">Adress</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Menu</h3>
+            <ul>
+                <li><a href="#">Desserts</a></li>
+                <li><a href="#">Main Dish</a></li>
+                <li><a href="#">Appetizers</a></li>
+                <li><a href="#">Offers</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+        <div class="copyright">
+            © 2024 BurgerHouse. All rights reserved
+        </div>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <span>—</span>
+            <a href="#">Cookie Settings</a>
+        </div>
+    </div>
+</footer>
+
+    <script src="code.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

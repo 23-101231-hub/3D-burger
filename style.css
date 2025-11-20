@@ -1,0 +1,1038 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Colors */
+    --color-primary: #BF6F18;
+    --color-primary-hover: #D67E1F;
+    --color-secondary: #852D2C;
+    --color-secondary-dark: rgba(125, 29, 28, 0.92);
+    --color-accent-yellow: #BF6F18;
+    --color-accent-cream: #FFEFC1;
+    
+    /* Background Colors */
+    --bg-dark: #000;
+    --bg-nav: #0D0D0D;
+    --bg-section: #1a1a1a;
+    
+    /* Text Colors */
+    --text-white: #FFF;
+    --text-white-87: rgba(255, 255, 255, 0.87);
+    --text-black: #000;
+    --text-gray: #333;
+    
+    /* Spacing */
+    --spacing-xs: 10px;
+    --spacing-sm: 20px;
+    --spacing-md: 40px;
+    --spacing-lg: 65px;
+    --spacing-xl: 100px;
+    --spacing-2xl: 120px;
+    
+    /* Transitions */
+    --transition-fast: 0.3s;
+    --transition-medium: 0.5s;
+    --transition-slow: 1.5s;
+    
+    /* Border Radius */
+    --radius-sm: 5px;
+    --radius-md: 7px;
+    --radius-lg: 12px;
+    
+    /* Shadows */
+    --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.1);
+    
+    /* Font Sizes */
+    --font-xs: 15px;
+    --font-sm: 16px;
+    --font-md: 18px;
+    --font-lg: 20px;
+    --font-xl: 22px;
+    --font-2xl: 24px;
+    --font-3xl: 28px;
+    --font-4xl: 30px;
+    --font-5xl: 36px;
+    --font-6xl: 38px;
+    --font-7xl: 65px;
+    
+    /* Font Weights */
+    --weight-regular: 400;
+    --weight-medium: 500;
+    --weight-semibold: 600;
+    --weight-bold: 700;
+}
+
+@font-face{
+    font-family: "Hot pizza";
+    src: url(hotpizza.ttf);
+}
+
+body {
+    font-family: "Manrope";
+    background-color: var(--bg-dark);
+    overflow-x: hidden;
+}
+
+/* ================================================================= */
+/* NAVIGATION */
+/* ================================================================= */
+
+nav {
+    width: 100%;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(3px);
+    padding-left: 161px;
+    padding-right: var(--spacing-2xl);
+    justify-content: space-between;
+    background: var(--bg-nav);
+    opacity: 0;
+    animation: fadeIn 1s ease-in 1s forwards;
+}
+
+.logo{
+    color: var(--text-white);
+    font-family: "Hot Pizza";
+    font-size: var(--font-2xl);
+    font-weight: var(--weight-regular);
+}
+
+.nav-links {
+    display: flex;
+    gap: var(--spacing-md);
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--text-white);
+    font-family: "Poppins";
+    font-size: var(--font-lg);
+    text-decoration: none;
+    font-weight: var(--weight-medium);
+    transition: color var(--transition-fast);
+}
+
+.nav-links a:hover {
+    color: var(--color-accent-yellow);
+}
+
+.button{
+    display: flex;
+    width: 163px;
+    height: 45px;
+    padding: var(--spacing-xs);
+    justify-content: center;
+    align-items: center;
+    gap: var(--spacing-xs);
+    border-radius: var(--radius-lg);
+    background: var(--color-primary);
+    color: var(--text-white);
+    font-family: "Manrope";
+    font-size: var(--font-xs);
+    font-weight: var(--weight-semibold);
+    text-decoration: none;
+    transition: background var(--transition-fast);
+}
+
+.button:hover {
+    background: var(--color-primary-hover);
+}
+
+.nav-bar{
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+/* ================================================================= */
+/* HERO SECTION */
+/* ================================================================= */
+
+.hero{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(imgs/Group\ 6.png);
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    cursor: pointer;
+    padding-top: var(--spacing-xl);
+    gap: var(--spacing-md);
+}
+
+.model{
+    width: 500px;
+    height: 400px;
+    opacity: 0;
+    transform: translateY(-600px);
+    animation: initialDropBurger var(--transition-slow) ease-out 0.5s forwards;
+}
+
+@keyframes initialDropBurger {
+    0% {
+        opacity: 0;
+        transform: translateY(-600px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-text{
+    color: var(--text-white);
+    text-align: center;
+    font-family: "Poppins";
+    font-size: var(--font-7xl);
+    font-weight: var(--weight-bold);
+    line-height: 84px; 
+    opacity: 0;
+    animation: fadeIn 1s ease-in 1s forwards;
+}
+
+.hero-text span{
+    color: var(--color-primary);
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* ================================================================= */
+/* SECTION 2 - CUSTOMIZE BURGER */
+/* ================================================================= */
+
+.section2{
+    background-image: url(imgs/resized_group33\ 1.png);
+    width: 100%;
+    height: 150vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: -200px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 250px 0 var(--spacing-xl) 0;
+}
+
+.section2-content {
+    width: 100%;
+    max-width: 1200px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 10;
+    padding-bottom: 160px;
+}
+
+.text-and-ingredients {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    padding: 0 50px;
+    position: relative;
+}
+
+.section2-text{
+    color: var(--text-black);
+    font-family: "Poppins";
+    font-size: var(--font-4xl);
+    font-weight: var(--weight-bold);
+    line-height: 1.2;
+    text-align: center;
+    margin-bottom: 50px;
+    z-index: 20;
+}
+
+.ingredient {
+    position: absolute;
+    width: 100%;
+    height: auto;
+}
+
+.ingredient-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    pointer-events: none;
+    flex-shrink: 0;
+    height: 450px;
+}
+
+.left-side {
+    width: 300px;
+    align-items: flex-end;
+    padding-right: var(--spacing-sm);
+    margin-right: 50px;
+    height: 450px;
+}
+
+.right-side {
+    width: 300px;
+    align-items: flex-start;
+    padding-left: var(--spacing-sm);
+    margin-left: 50px;
+    height: 450px;
+}
+
+.ingredient-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+}
+
+.right-side .ingredient-item {
+    justify-content: flex-start;
+}
+
+.label {
+    color: var(--text-black);
+    font-family: "Poppins";
+    font-size: var(--font-md);
+    font-weight: var(--weight-semibold);
+    white-space: nowrap;
+    z-index: 5;
+}
+
+.line {
+    position: absolute;
+    width: 150px;
+    height: 50px;
+    overflow: visible;
+}
+
+.line path {
+    stroke: var(--color-primary);
+    stroke-width: 2;
+    fill: none;
+}
+
+.left-side .line {
+    right: 0;
+    transform: translateX(100%);
+}
+
+.right-side .line {
+    left: 0;
+    transform: translateX(-100%) scaleX(-1);
+}
+
+.left-side .ingredient-item[data-label="Lettuce"] .line {
+    top: -20px;
+    right: -150px;
+    transform: rotate(15deg);
+}
+
+.left-side .ingredient-item[data-label="Cheddar"] .line {
+    top: -20px;
+    right: -150px;
+    transform: rotate(15deg);
+}
+
+.right-side .ingredient-item[data-label="Bun"] .line {
+    top: -20px;
+    left: -150px;
+    transform: rotate(-15deg) scaleX(-1);
+}
+
+.right-side .ingredient-item[data-label="Tomatoes"] .line {
+    top: -20px;
+    left: -150px;
+    transform: rotate(-15deg) scaleX(-1);
+}
+
+.right-side .ingredient-item[data-label="Beef Burger"] .line {
+    top: -20px;
+    left: -150px;
+    transform: rotate(-15deg) scaleX(-1);
+}
+
+.add-more-things {
+    text-decoration: none;
+    width: 180px;
+    height: 50px;
+    font-size: var(--font-sm);
+    border-radius: var(--radius-sm);
+    background: var(--color-primary);
+    color: var(--text-white);
+    box-shadow: var(--shadow-sm);
+}
+
+.burger-in-section2 {
+    position: relative;
+    width: 440px;
+    height: 597px;
+    z-index: 1;
+    flex-shrink: 0;
+}
+
+.burger-in-section2-placeholder {
+    width: 440px;
+    height: 450px; 
+    flex-shrink: 0;
+}
+
+/* ================================================================= */
+/* SECTION 3 - OUR STORY */
+/* ================================================================= */
+
+.section3{
+    display: flex;
+    flex-direction: row;
+    padding-left: var(--spacing-2xl);
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.text-box{
+    display: flex;
+    flex-direction: column;
+    gap: 69px;
+}
+
+.section3-header{
+    color: var(--text-white);
+    font-family: "Poppins";
+    font-size: var(--font-5xl);
+    font-weight: var(--weight-bold);
+}
+
+.p1{
+    color: var(--text-white);
+    font-family:"Manrope";
+    font-size: var(--font-xl);
+    font-weight: var(--weight-medium);
+    line-height: 161%; 
+    letter-spacing: 1.54px;
+}
+
+/* ================================================================= */
+/* PAPER SECTION - OFFER */
+/* ================================================================= */
+
+.paper-section{
+    background-image: url(imgs/paper.png);
+    width: 100%;
+    height: 468px;
+    background-repeat: no-repeat;
+    display: flex;
+    background-position: center;
+    margin-left: 200px;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.paper-bigbox{
+    transform: translateX(100%);
+    opacity: 0;
+    transition: transform var(--transition-medium) ease-out, opacity var(--transition-medium) ease-out;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.paper-text{
+    color: var(--color-secondary);
+    font-family: "Poppins";
+    font-size: var(--font-6xl);
+    font-weight: var(--weight-bold);
+}
+
+.paper-smallbox{
+    display: flex;
+    flex-direction: row;
+    gap: var(--spacing-lg);
+}
+
+.paper-section:hover .paper-bigbox{
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.button2{
+    text-decoration: none;
+    display: flex;
+    width: 170px;
+    height: 53px;
+    padding: var(--spacing-xs);
+    justify-content: center;
+    align-items: center;
+    gap: var(--spacing-xs);
+    border-radius: var(--radius-md);
+    background: var(--color-secondary-dark);
+    color: var(--text-white);
+    font-family: "Poppins";
+    font-size: var(--font-lg);
+    font-weight: var(--weight-semibold);
+}
+
+/* ================================================================= */
+/* SECTION 5 - PRODUCT SHOWCASE (BURGER) */
+/* ================================================================= */
+
+.section5{
+    background-image: url(imgs/Group\ 36.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 105%;
+    height: 117vh;
+    margin-left: -32px;
+    margin-top: -102px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding-left: 130px;
+    gap: 95px;
+}
+
+.section5-box{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.section5-smalltext{
+    color: var(--color-accent-cream);
+    font-family: "Poppins";
+    font-size: var(--font-3xl);
+    font-weight: var(--weight-bold);
+    line-height: 39px; 
+}
+
+.section5-title{
+    color: var(--text-white);
+    font-family: "Poppins";
+    font-size: var(--font-5xl);
+    font-weight: var(--weight-bold);
+    line-height: 44px; 
+}
+
+.p2{
+    color: var(--text-white-87);
+    font-family: "Poppins";
+    font-size: 23px;
+    font-weight: var(--weight-bold);
+}
+
+.button3{
+    display: flex;
+    width: 202px;
+    height: 54px;
+    padding: var(--spacing-xs);
+    justify-content: center;
+    align-items: center;
+    gap: var(--spacing-xs);
+    border-radius: var(--radius-md);
+    background: var(--text-white);
+    color: var(--color-secondary);
+    font-family: "Poppins";
+    font-size: var(--font-lg);
+    font-weight: var(--weight-semibold);
+}
+
+.button3 .change{
+    color: var(--text-white);
+    background: var(--color-secondary);
+}
+
+.model3{
+    width: 620px;
+    height: 620px;
+}
+
+/* ================================================================= */
+/* SECTION 6 - PRODUCT SHOWCASE (FRIES) */
+/* ================================================================= */
+
+.section6{
+    background-image: url(imgs/Group\ 39.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 86%;
+    height: 117vh;
+    justify-content: center;
+    align-items: center;
+    margin-top: -102px;
+    display: flex;
+    flex-direction: row;
+    gap: var(--spacing-xl);
+}
+
+.model4{
+    width: 610px;
+    height: 610px;
+}
+
+/* ================================================================= */
+/* FOOTER */
+/* ================================================================= */
+
+.footer {
+    background-image: url(imgs/ChatGPT\ Image\ Nov\ 5\,\ 2025\,\ 11_31_52\ AM\ \(1\)\ 2.png);
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.footer-content {
+    padding: 190px var(--spacing-md) var(--spacing-md);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    gap: var(--spacing-2xl);
+    display: flex;
+    justify-content: center;
+}
+
+.footer-column h2 {
+    font-family: "Hot Pizza";
+    font-size: 2.5rem;
+    color: var(--color-secondary);
+    font-weight: var(--weight-bold);
+    margin-bottom: var(--spacing-sm);
+    line-height: 1.1;
+}
+
+.footer-column h3 {
+    font-family: "manrope";
+    font-size: 1.4rem;
+    color: var(--color-secondary);
+    font-weight: var(--weight-semibold);
+    margin-bottom: 25px;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 15px;
+}
+
+.footer-column ul li a {
+    font-family: "manrope";
+    color: var(--text-gray);
+    text-decoration: none;
+    font-size: 1.05rem;
+    transition: color var(--transition-fast);
+}
+
+.footer-column ul li a:hover {
+    color: var(--color-secondary);
+}
+
+.footer-divider {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+    border-top: 2px solid var(--color-secondary);
+}
+
+.footer-bottom {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 25px var(--spacing-md);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.copyright {
+    font-family: "manrope";
+    color: var(--color-secondary);
+    font-size: 1rem;
+}
+
+.footer-links {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-links a {
+    font-family: "manrope";
+    color: var(--color-secondary);
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.footer-links span {
+    color: var(--color-secondary);
+}
+
+/* ================================================================= */
+/* RESPONSIVENESS */
+/* ================================================================= */
+
+/* Tablet (max-width: 1024px) */
+@media (max-width: 1024px) {
+    body {
+        font-size: 90%;
+    }
+
+    nav {
+        height: auto;
+        padding: var(--spacing-sm) var(--spacing-md);
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        gap: 15px;
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: var(--font-sm);
+    }
+
+    .nav-bar {
+        margin-top: 15px;
+    }
+
+    .hero {
+        height: auto;
+        min-height: 70vh;
+        padding: 60px var(--spacing-sm);
+        flex-direction: column;
+        gap: var(--spacing-sm);
+        align-items: center;
+    }
+
+    .hero-text {
+        font-size: 3rem;
+        line-height: 1.2;
+    }
+
+    .model {
+        width: 80%;
+        max-width: 350px;
+        height: auto;
+    }
+
+    .section2 {
+        height: auto;
+        padding: var(--spacing-xl) var(--spacing-sm);
+        margin-top: 0;
+    }
+
+    .section2-content {
+        padding-bottom: 50px;
+    }
+
+    .text-and-ingredients {
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+    }
+
+    .section2-text {
+        font-size: 2rem;
+        margin-bottom: var(--spacing-4xl);
+    }
+
+    .ingredient-list {
+        height: auto;
+        flex-direction: column;
+        gap: var(--spacing-sm);
+        width: 100%;
+        align-items: center;
+    }
+
+    .left-side, .right-side {
+        width: 100%;
+        align-items: center;
+        padding: 0;
+        margin: 0;
+        height: auto;
+    }
+
+    .burger-in-section2-placeholder {
+        width: 70%;
+        max-width: 300px;
+        height: auto;
+        margin: var(--spacing-4xl) 0;
+    }
+
+    .section3 {
+        flex-direction: column;
+        padding: 50px var(--spacing-sm);
+        align-items: center;
+        gap: var(--spacing-4xl);
+    }
+
+    .text-box {
+        gap: var(--spacing-sm);
+        text-align: center;
+    }
+
+    .section3 img {
+        width: 90%;
+        max-width: 400px;
+        height: auto;
+    }
+
+    .section3-header {
+        font-size: 2.2rem;
+    }
+
+    .p1 {
+        font-size: 1rem;
+        line-height: 1.6;
+        letter-spacing: normal;
+    }
+
+    .paper-section {
+        height: auto;
+        padding: var(--spacing-md) var(--spacing-sm);
+        margin: 0;
+        background-size: cover;
+    }
+
+    .paper-bigbox {
+        align-items: center;
+        text-align: center;
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+    .paper-text {
+        font-size: 2rem;
+    }
+
+    .paper-smallbox {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .section5, .section6 {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 50px var(--spacing-sm);
+        flex-direction: column;
+        gap: var(--spacing-4xl);
+        background-image: none;
+        background-color: var(--bg-section);
+    }
+
+    .section6 {
+        flex-direction: column-reverse;
+    }
+
+    .section5-box {
+        text-align: center;
+        gap: 15px;
+    }
+
+    .section5-smalltext {
+        font-size: 1.5rem;
+    }
+
+    .section5-title {
+        font-size: 2rem;
+        line-height: 1.3;
+    }
+
+    .p2 {
+        font-size: 1rem;
+    }
+
+    .model3, .model4 {
+        width: 80%;
+        max-width: 350px;
+        height: 350px;
+    }
+
+    .footer-content {
+        padding: 80px var(--spacing-sm) var(--spacing-md);
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: var(--spacing-4xl);
+    }
+
+    .footer-column {
+        text-align: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+/* Mobile (max-width: 767px) */
+@media (max-width: 767px) {
+    body {
+        font-size: 85%;
+    }
+
+    nav {
+        justify-content: space-between;
+        padding: 15px var(--spacing-sm);
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .logo {
+        font-size: 1.8rem;
+    }
+
+    .nav-bar {
+        margin-top: 0;
+    }
+
+    .nav-bar .button {
+        display: none;
+    }
+
+    .hero {
+        min-height: 50vh;
+        padding: var(--spacing-md) 15px;
+    }
+
+    .hero-text {
+        font-size: 2.5rem;
+    }
+
+    .model {
+        width: 90%;
+        max-width: 280px;
+    }
+
+    .section2 {
+        padding: 60px 15px;
+    }
+
+    .section2-text {
+        font-size: 1.8rem;
+    }
+
+    .burger-in-section2-placeholder {
+        width: 80%;
+        max-width: 250px;
+    }
+
+    .ingredient-item .label {
+        font-size: 1rem;
+    }
+
+    .section3 {
+        padding: var(--spacing-md) 15px;
+    }
+
+    .section3-header {
+        font-size: 2rem;
+    }
+
+    .p1 {
+        font-size: 0.9rem;
+    }
+
+    .paper-section {
+        padding: var(--spacing-4xl) 15px;
+    }
+
+    .paper-text {
+        font-size: 1.5rem;
+    }
+
+    .button2 {
+        width: 150px;
+        height: 45px;
+        font-size: 1rem;
+    }
+
+    .section5, .section6 {
+        padding: var(--spacing-md) 15px;
+    }
+
+    .section5-smalltext {
+        font-size: 1.2rem;
+    }
+
+    .section5-title {
+        font-size: 1.8rem;
+    }
+
+    .p2 {
+        font-size: 0.9rem;
+    }
+
+    .model3, .model4 {
+        width: 90%;
+        max-width: 280px;
+        height: 280px;
+    }
+
+    .section2-text,
+    .ingredient-list {
+        display: none;
+    }
+
+    .add-more-things {
+        display: flex !important;
+        margin-top: var(--spacing-sm);
+    }
+
+    .section2 {
+        padding: 60px 15px;
+        height: auto;
+    }
+
+    .footer-content {
+        padding: 60px 15px var(--spacing-4xl);
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .footer-column {
+        text-align: center;
+    }
+
+    .footer-column h2 {
+        font-size: 2rem;
+    }
+
+    .footer-column h3 {
+        font-size: 1.2rem;
+    }
+
+    .footer-column ul li a {
+        font-size: 1rem;
+    }
+}
+
+
+
+
+
+
+
