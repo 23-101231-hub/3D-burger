@@ -49,7 +49,7 @@ function animateBurgerAndScroll() {
     function step(currentTime) {
         const elapsed = currentTime - startTime;
         const progress = Math.min(elapsed / scrollDuration, 1);
-        // Easing function (e.g., ease-in-out cubic)
+  
         const easeProgress = 0.5 - 0.5 * Math.cos(progress * Math.PI);
         window.scrollTo(0, startScroll + distance * easeProgress);
 
