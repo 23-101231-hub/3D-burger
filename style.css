@@ -147,6 +147,12 @@ nav {
     gap: var(--spacing-sm);
 }
 
+.mobile-menu-icon {
+    display: none;
+    font-size: 32px;
+    color: var(--text-white);
+    cursor: pointer;
+}
 
 
 .hero{
@@ -425,23 +431,34 @@ nav {
     width: 100%;
     height: 468px;
     background-repeat: no-repeat;
+    background-position: right;       /* مهم جداً */
+    background-size: contain;          /* عشان الورقة تبان كاملة */
     display: flex;
-    background-position: center;
-    margin-left: 200px;
-    justify-content: center;
-    align-items: center;
+    justify-content: center;           /* يخلي المحتوى في نص العرض */
+    align-items: center;               /* يخلي المحتوى في نص الارتفاع */
     overflow: hidden;
     position: relative;
 }
 
+
 .paper-bigbox{
-    transform: translateX(100%);
-    opacity: 0;
-    transition: transform var(--transition-medium) ease-out, opacity var(--transition-medium) ease-out;
+    transform: none;                   /* نشيل دخول من اليمين */
+    opacity: 1;                        /* يظهر على طول */
     display: flex;
     flex-direction: column;
     gap: 25px;
+    text-align: center;                /* عشان يبقى في النص */
+    align-items: center;
+    transform: translateX(150%);  /* يبدأ خارج الشاشة من اليمين */
+    opacity: 0;
+    transition: transform 0.8s ease-out, opacity 0.8s ease-out;
 }
+
+.paper-bigbox.animate-in {
+    transform: translateX(0);   /* يوصل مكانه */
+    opacity: 1;                 /* يظهر */
+}
+
 
 .paper-text{
     color: var(--color-secondary);
@@ -492,7 +509,7 @@ nav {
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    padding-left: 130px;
+    /* padding-left: 130px; */
     gap: 95px;
 }
 
@@ -541,7 +558,7 @@ nav {
     font-weight: var(--weight-semibold);
 }
 
-.button3 .change{
+.button3.change{
     color: var(--text-white);
     background: var(--color-secondary);
 }
@@ -876,10 +893,7 @@ nav {
     nav {
         justify-content: space-between;
         padding: 15px var(--spacing-sm);
-    }
-
-    .nav-links {
-        display: none;
+        position: relative;
     }
 
     .logo {
@@ -887,29 +901,55 @@ nav {
     }
 
     .nav-bar {
-        margin-top: 0;
+        display: none; /* نخفي الـ login/register والآيكونات في الموبايل */
     }
 
-    .nav-bar .button {
+    .mobile-menu-icon {
+        display: block;
+        z-index: 1001;
+    }
+
+    .nav-links {
         display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: var(--bg-nav);
+        flex-direction: column;
+        align-items: center;
+        gap: var(--spacing-sm);
+        padding: 20px 0;
+        z-index: 1000;
+    }
+
+    nav.mobile-nav-active .nav-links {
+        display: flex;
     }
 
     .hero {
         min-height: 50vh;
         padding: var(--spacing-md) 15px;
+        flex-direction: column;
+        gap: var(--spacing-sm);
+        align-items: center;
+        text-align: center;
     }
 
     .hero-text {
         font-size: 2.5rem;
+        line-height: 1.2;
     }
 
     .model {
         width: 90%;
         max-width: 280px;
+        height: auto;
     }
 
     .section2 {
         padding: 60px 15px;
+        height: auto;
     }
 
     .section2-text {
@@ -927,6 +967,10 @@ nav {
 
     .section3 {
         padding: var(--spacing-md) 15px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: var(--spacing-md);
     }
 
     .section3-header {
@@ -935,14 +979,17 @@ nav {
 
     .p1 {
         font-size: 0.9rem;
+        line-height: 1.6;
     }
 
     .paper-section {
         padding: var(--spacing-4xl) 15px;
+        background-size: cover;
     }
 
     .paper-text {
         font-size: 1.5rem;
+        text-align: center;
     }
 
     .button2 {
@@ -951,8 +998,22 @@ nav {
         font-size: 1rem;
     }
 
-    .section5, .section6 {
+    .section5,
+    .section6 {
         padding: var(--spacing-md) 15px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: var(--spacing-lg);
+        width: 100%;
+        height: auto;
+        margin: 0;
+        background-image: none;
+        background-color: var(--bg-section);
+    }
+
+    .section6 {
+        flex-direction: column-reverse;
     }
 
     .section5-smalltext {
@@ -967,12 +1028,14 @@ nav {
         font-size: 0.9rem;
     }
 
-    .model3, .model4 {
+    .model3,
+    .model4 {
         width: 90%;
         max-width: 280px;
         height: 280px;
     }
 
+    /* الاختيارات في Section2 تختفي في الموبايل زي ما كنتِ عاملة */
     .section2-text,
     .ingredient-list {
         display: none;
@@ -981,11 +1044,6 @@ nav {
     .add-more-things {
         display: flex !important;
         margin-top: var(--spacing-sm);
-    }
-
-    .section2 {
-        padding: 60px 15px;
-        height: auto;
     }
 
     .footer-content {
@@ -1010,7 +1068,14 @@ nav {
     .footer-column ul li a {
         font-size: 1rem;
     }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
 }
+
 
 
 

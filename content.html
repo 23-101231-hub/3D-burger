@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="content.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- Import the component -->
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="logo">Burger <br> House</div>
+            
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="aboutus.html">About us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="#content">Content</a></li>
+            <li><a href="#order">Order</a></li>
+        </ul>
+            
+        <div class="nav-bar">
+            <img src="imgs/Frame 13.png" alt="">
+            <img src="imgs/Frame 12.png" alt="">
+            <a class="button" href="">LOGIN   REGISTER</a>
+        </div>
+    
+      
+        <div class="mobile-menu-icon">☰</div>
+    </nav>
+    
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 id="h1-original">Our buns are baked fresh daily using premium flour and natural ingredients. Soft on the inside, perfectly golden on the outside.</h1>
+            <h1 id="h1-new" class="hidden">We use only 100% premium beef fresh, never frozen.Our meat comes from trusted local farms that care about quality and taste just as much as we do.</h1>
+            <h1 id="h1-third" class="hidden">We pick our lettuce, tomatoes, and vegetables daily from trusted local farms. Everything is hand selected to make sure it's crisp, colorful, and full of natural flavor.</h1>
+        </div>
+
+        <div class="bun-section">
+            <div class="bun-image" id="bun-trigger">
+               <img src="imgs/_ (1) 4.png" alt="Burger Bun">
+            </div>
+        
+            <div class="beef-image hidden">
+                <img src="imgs/_ (1) 3.png" alt="">
+            </div>
+        
+            <div class="lettuce-tomato-image hidden">
+                <img src="imgs/_ (1) 1.png" alt="">
+            </div>
+        
+        
+            <div class="bun-top-image hidden">
+      
+                <img src="imgs/Group 7.png" alt="">
+            </div>
+        
+            <div class="click-text">click</div>
+            <div class="arrow">↑</div>
+        
+           
+            <h1 class="final-text hidden">Take your bite</h1>
+            <button class="cta-btn hidden">Order Now</button>
+            
+        </div>
+        
+    </section>
+
+
+
+    <section class="section2">
+        <div class="section2-bg"></div>   
+     <div class="text-box">
+        <div class="section2-header">Our Secret Sauce</div>
+        <div class="section2-title">Our Buffalo sauce isn't just spicy <br>
+            it's legendary.</div>
+        <div class="section2-p">Made with a secret blend of chili, butter, and <br>
+             a touch of tang, it hits the perfect balance <br>
+              between heat and flavor.</div>
+     </div>
+     <img src="imgs/Gemini_Generated_Image_de6xh8de6xh8de6x (1) (1) 2.png" alt="">
+    </section>
+
+
+<section class="section3">
+    <div class="section3-bg"></div>
+    <model-viewer class="model" src="model/model4/french fries 3d model (3).glb" ar ar-modes="webxr scene-viewer quick-look" camera-orbit="80deg 60deg 2m" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+        <div class="progress-bar hide" slot="progress-bar">
+            <div class="update-bar"></div>
+        </div>
+        <button slot="ar-button" id="ar-button">
+            View in your space
+        </button>
+        <!-- <div id="ar-prompt">
+            <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+        </div> -->
+    </model-viewer>
+
+    <div class="text-box">
+        <div class="section3-header">Our Special Fries</div>
+        <div class="section3-p">Our fries are a full-on flavor experience — freshly <br>
+             cut, golden-crispy, and seasoned with our <br>
+             signature blend for a bite you'll never forget.</div>
+        <div class="section3-p">Using top-quality potatoes, we serve multiple <br>
+             styles: classic, shoestring, wedges, and fully <br>
+              loaded fries stacked with cheese and bold sauces.</div>
+    </div>
+</section>
+
+
+
+
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-column">
+            <h2>Burger<br>House</h2>
+        </div>
+
+        <div class="footer-column">
+            <h3>About us</h3>
+            <ul>
+                <li><a href="#">Catering & Events</a></li>
+                <li><a href="#">Our Story</a></li>
+                <li><a href="#">Our Team</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Explore</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Reservation</a></li>
+                <li><a href="#">Featured dish</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Contact us</h3>
+            <ul>
+                <li><a href="#">Email</a></li>
+                <li><a href="#">Phone</a></li>
+                <li><a href="#">Address</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Menu</h3>
+            <ul>
+                <li><a href="#">Desserts</a></li>
+                <li><a href="#">Main Dish</a></li>
+                <li><a href="#">Appetizers</a></li>
+                <li><a href="#">Offers</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+        <div class="copyright">
+            © 2024 BurgerHouse. All rights reserved
+        </div>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <span>—</span>
+            <a href="#">Cookie Settings</a>
+        </div>
+    </div>
+</footer>
+
+
+
+    <script src="content.js"></script>
+</body>
+</html>
+
+
+
+
+

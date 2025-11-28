@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger House - Products</title>
+    <link rel="stylesheet" href="products.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- Import the component -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="logo">Burger <br> House</div>
+        
+        <!-- Hamburger Menu -->
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="aboutus.html">About us</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="content.html">Content</a></li>
+            <li><a href="#order">Order</a></li>
+        </ul>
+        
+        <div class="nav-bar">
+            <img src="imgs/Frame 13.png" alt="">
+            <img src="imgs/Frame 12.png" alt="">
+            <a class="button" href="">LOGIN   REGISTER</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="text-box">
+            <div class="hero-text">Discover Our <br> Delicious Creations</div>
+            <div class="p1">From juicy burgers to crispy sides and fresh bites – <br>
+                every item is made with care, passion, and real flavor</div>
+        </div>
+
+        <model-viewer class="model" src="model/model3/hamburger 3d model 2.glb" ar ar-modes="webxr scene-viewer quick-look" camera-orbit="90deg 90deg 2m" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+            <div class="progress-bar hide" slot="progress-bar">
+                <div class="update-bar"></div>
+            </div>
+            <button slot="ar-button" id="ar-button">
+                View in your space
+            </button>
+        </model-viewer>
+    </section>
+
+    <section class="section2">
+        <div class="bigbox">
+            <div class="title">WE SERVE</div>
+            <div class="three-burger-box">
+                <div class="img-wrap">
+                    <img src="imgs/Group 18.png" alt="">
+                    <div class="caption">Chicken Burger</div>
+                </div>
+
+                <div class="img-wrap">
+                    <img src="imgs/Group 19.png" alt="">
+                    <div class="caption2">Beef Burger</div>
+                </div>
+
+                <div class="img-wrap">
+                    <img src="imgs/Group 20.png" alt="">
+                    <div class="caption3">Appetizer</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section3" id="about">
+        <div class="section3-textbox">
+            <div class="section3-header">New Special Dish</div>
+            <div class="section3-title">Black Flame Burger</div>
+            <div class="section3-p">The Black Flame Burger blends premium <br>
+                beef with a kick of heat and rich smoky <br>
+                flavor – all wrapped in our signature <br>
+                black bun.</div>
+            <a class="button2" href="">Try Now</a>
+        </div>
+        <img src="imgs/Group 45.png" alt="">
+    </section>
+
+    <section class="menu-section" id="products">
+        <div class="menu-inner">
+            <!-- Left burger card -->
+            <article class="burger-card">
+                <div class="burger-img-wrapper">
+                    <img class="burger" src="imgs/Mushroom Swiss Burger 1.png" alt="">
+                </div>
+                <h3 class="burger-title">Mushroom Melt-Burger</h3>
+                <div class="burger-desc">
+                    Beef patty, sautéed mushrooms, Swiss cheese, and creamy mushroom sauce.
+                </div>
+                <div class="card-bottom">
+                    <span class="price">250 EGP</span>
+                    <div class="qty-control" data-id="mushroom">
+                        <button class="qty-btn minus">−</button>
+                        <span class="qty-value">0</span>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Right burger card -->
+            <article class="burger-card right-card">
+                <div class="burger-img-wrapper">
+                    <img class="burger2" src="imgs/Black Truffle and Brie Beef Burger with Caramelized Shallots Recipe 1.png" alt="">
+                </div>
+                <h3 class="burger-title">Caramelized onions-Burger</h3>
+                <div class="burger-desc">
+                    Beef patty, Swiss cheese, caramelized onions, lettuce, tomato, garlic mayo, brioche bun.
+                </div>
+                <div class="card-bottom">
+                    <span class="price">290 EGP</span>
+                    <div class="qty-control" data-id="onion">
+                        <button class="qty-btn minus">-</button>
+                        <span class="qty-value">0</span>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="section4">
+        <div class="menu-inner2">
+            <article class="burger-card2">
+                <div class="burger-img-wrapper2">
+                    <img class="burger4" src="imgs/Post by @foodat88 · 1 image 1.png" alt="">
+                </div>
+                <h3 class="burger-title">Mushroom Melt-Burger</h3>
+                <div class="burger-desc">
+                    Beef patty, sautéed mushrooms, Swiss cheese, and creamy mushroom sauce.
+                </div>
+                <div class="card-bottom">
+                    <span class="price">250 EGP</span>
+                    <div class="qty-control" data-id="mushroom">
+                        <button class="qty-btn minus">-</button>
+                        <span class="qty-value">0</span>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="burger-card2 right-card">
+                <div class="burger-img-wrapper">
+                    <img class="burger3" src="imgs/Double Cheeseburger with Melted Cheese 1.png" alt="">
+                </div>
+                <h3 class="burger-title">Caramelized onions-Burger</h3>
+                <div class="burger-desc">
+                    Beef patty, Swiss cheese, caramelized onions, lettuce, tomato, garlic mayo, brioche bun.
+                </div>
+                <div class="card-bottom">
+                    <span class="price">290 EGP</span>
+                    <div class="qty-control" data-id="onion">
+                        <button class="qty-btn minus">-</button>
+                        <span class="qty-value">0</span>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="section5">
+        <div class="menu-inner">
+            <!-- Left burger card -->
+            <article class="burger-card">
+                <div class="burger-img-wrapper">
+                    <img class="burger5" src="imgs/Garlic-Honey BBQ Chicken Burger 1.png" alt="">
+                </div>
+                <h3 class="burger-title">Honey Siracha Chicken Burger</h3>
+                <div class="burger-desc">
+                    Beef patty, sautéed mushrooms, Swiss cheese, and creamy mushroom sauce.
+                </div>
+                <div class="card-bottom">
+                    <span class="price">250 EGP</span>
+                    <div class="qty-control" data-id="mushroom">
+                        <button class="qty-btn minus">-</button>
+                        <span class="qty-value">0</span>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Right burger card -->
+            <article class="burger-card right-card2">
+                <div class="burger-img-wrapper">
+                    <img class="burger6" src="imgs/🍔 Korean Fried Chicken Burger 🔥__🥄 Ingredients__For the Fried Chicken___2 boneless, skinless chicken thighs 🍗_1 cup buttermilk 🥛_1 tsp garlic powder_1_2 tsp salt_1_2 tsp black pepper_1 cup all-purpose flour_1_2 cup cornstarc 1.png" alt="">
+                </div>
+                <h3 class="burger-title">Korean fried chicken</h3>
+                <div class="burger-desc">
+                    Fried chicken, Swiss cheese, lettuce, tomato, garlic mayo, brioche bun.
+                </div>
+                <div class="card-bottom">
+                    <span class="price">290 EGP</span>
+                    <div class="qty-control" data-id="onion">
+                        <button class="qty-btn minus">-</button>
+                        <span class="qty-value">0</span>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="section6" id="order">
+        <div class="section6-text">Write your review</div>
+        <form>
+            <input class="form" type="text" placeholder="Your review..">
+            <a class="button3" href="">Submit</a>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h2>Burger<br>House</h2>
+            </div>
+
+            <div class="footer-column">
+                <h3>About us</h3>
+                <ul>
+                    <li><a href="#">Catering & Events</a></li>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Our Team</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Reservation</a></li>
+                    <li><a href="#">Featured dish</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact us</h3>
+                <ul>
+                    <li><a href="#">Email</a></li>
+                    <li><a href="#">Phone</a></li>
+                    <li><a href="#">Address</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Menu</h3>
+                <ul>
+                    <li><a href="#">Desserts</a></li>
+                    <li><a href="#">Main Dish</a></li>
+                    <li><a href="#">Appetizers</a></li>
+                    <li><a href="#">Offers</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <div class="footer-bottom">
+            <div class="copyright">
+                © 2024 BurgerHouse. All rights reserved
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <span>—</span>
+                <a href="#">Cookie Settings</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="products.js"></script>
+</body>
+</html>
