@@ -1,4 +1,4 @@
-// ========== MOBILE NAV BURGER ==========
+
 const nav = document.querySelector('nav');
 const mobileMenuIcon = document.querySelector('.mobile-menu-icon');
 
@@ -8,7 +8,7 @@ if (nav && mobileMenuIcon) {
     });
 }
 
-// ========== BURGER ANIMATION TO SECTION 2 ==========
+
 const burger = document.querySelector('.model');
 const burgerPlaceholder = document.querySelector('.burger-in-section2-placeholder');
 const section2 = document.querySelector('.section2');
@@ -23,7 +23,7 @@ if (burger && burgerPlaceholder && section2) {
 
         const burgerRect = burger.getBoundingClientRect();
 
-        // Fix the burger in place before animation
+    
         burger.style.position = 'fixed';
         burger.style.top = `${burgerRect.top}px`;
         burger.style.left = `${burgerRect.left}px`;
@@ -36,10 +36,10 @@ if (burger && burgerPlaceholder && section2) {
         burger.style.animation = 'none';
         burger.style.opacity = '1';
 
-        // force reflow
+ 
         void burger.offsetWidth;
 
-        // Animate position
+ 
         const scrollDuration = 1500;
         burger.style.transition =
             'top 1.5s cubic-bezier(0.68, -0.55, 0.265, 1.55), ' +
@@ -55,10 +55,10 @@ if (burger && burgerPlaceholder && section2) {
             const progress = Math.min(elapsed / scrollDuration, 1);
             const easeProgress = 0.5 - 0.5 * Math.cos(progress * Math.PI);
 
-            // Smooth scroll
+        
             window.scrollTo(0, startScroll + distance * easeProgress);
 
-            // Move burger toward the placeholder
+           
             const placeholderRect = burgerPlaceholder.getBoundingClientRect();
             const targetTop = placeholderRect.top;
             const targetLeft = placeholderRect.left;
@@ -74,7 +74,7 @@ if (burger && burgerPlaceholder && section2) {
         requestAnimationFrame(step);
 
         setTimeout(() => {
-            // Reset inline styles
+         
             burger.style.position = '';
             burger.style.top = '';
             burger.style.left = '';
@@ -84,13 +84,13 @@ if (burger && burgerPlaceholder && section2) {
             burger.style.transition = '';
             burger.style.pointerEvents = '';
 
-            // Replace placeholder with burger
+           
             burgerPlaceholder.parentNode.replaceChild(burger, burgerPlaceholder);
 
             burger.classList.add('burger-in-section2');
             burger.style.opacity = '1';
 
-            // Change image after animation
+        
             burger.src = newBurgerSrc;
 
             burger.classList.remove('is-animating');
@@ -105,7 +105,7 @@ if (burger && burgerPlaceholder && section2) {
         }
     });
 }
-// ========== PAPER SECTION ANIMATION ==========
+
 const paperSection = document.querySelector('.paper-section');
 const paperBox = document.querySelector('.paper-bigbox');
 

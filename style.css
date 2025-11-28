@@ -431,32 +431,33 @@ nav {
     width: 100%;
     height: 468px;
     background-repeat: no-repeat;
-    background-position: right;       /* مهم جداً */
-    background-size: contain;          /* عشان الورقة تبان كاملة */
+    background-position: right;       
+    background-size: contain;          
     display: flex;
-    justify-content: center;           /* يخلي المحتوى في نص العرض */
-    align-items: center;               /* يخلي المحتوى في نص الارتفاع */
+    justify-content: center;           
+    align-items: center;               
     overflow: hidden;
     position: relative;
 }
 
 
 .paper-bigbox{
-    transform: none;                   /* نشيل دخول من اليمين */
-    opacity: 1;                        /* يظهر على طول */
+    padding-left: 569px;
+    transform: none;                   
+    opacity: 1;                        
     display: flex;
     flex-direction: column;
     gap: 25px;
-    text-align: center;                /* عشان يبقى في النص */
+    text-align: center;               
     align-items: center;
-    transform: translateX(150%);  /* يبدأ خارج الشاشة من اليمين */
+    transform: translateX(150%);  
     opacity: 0;
     transition: transform 0.8s ease-out, opacity 0.8s ease-out;
 }
 
 .paper-bigbox.animate-in {
-    transform: translateX(0);   /* يوصل مكانه */
-    opacity: 1;                 /* يظهر */
+    transform: translateX(0);   
+    opacity: 1;                
 }
 
 
@@ -901,8 +902,7 @@ nav {
     }
 
     .nav-bar {
-        display: none; /* نخفي الـ login/register والآيكونات في الموبايل */
-    }
+        display: none; 
 
     .mobile-menu-icon {
         display: block;
@@ -1035,7 +1035,7 @@ nav {
         height: 280px;
     }
 
-    /* الاختيارات في Section2 تختفي في الموبايل زي ما كنتِ عاملة */
+    
     .section2-text,
     .ingredient-list {
         display: none;
@@ -1078,7 +1078,7 @@ nav {
 
 
 
-
+}
 
 
 
